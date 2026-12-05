@@ -1,0 +1,7 @@
+# Sample indicators using documentation / reserved ranges only (safe, not real threats)
+203.0.113.45
+198.51.100.23
+example[.]com
+hxxps://example[.]org/login
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f
+not-an-ioc
